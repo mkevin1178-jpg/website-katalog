@@ -17,23 +17,29 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-brand-red-dark text-white">
-      <Container className="py-12">
+    <footer className="relative isolate overflow-hidden bg-brand-red-dark text-white">
+      <svg
+        aria-hidden="true"
+        focusable="false"
+        viewBox="0 0 600 600"
+        className="pointer-events-none absolute -bottom-24 -right-24 z-0 h-80 w-80 rotate-12 text-brand-yellow opacity-[0.08] sm:-bottom-32 sm:-right-16 sm:h-96 sm:w-96"
+        fill="currentColor"
+      >
+        <path d="M 304 18 C 409 5 505 48 552 127 C 600 207 592 313 548 397 C 504 481 424 545 330 564 C 236 583 138 548 84 477 C 30 406 22 304 60 220 C 98 136 190 34 304 18 Z" />
+      </svg>
+
+      <Container className="relative z-10 py-12">
         <div className="grid gap-10 md:grid-cols-3">
           <div className="space-y-4">
-            <Link href="/" className="flex items-center gap-2 py-1">
+            <Link href="/" className="inline-flex items-center py-1">
               <Image
-                src="/images/logo-pempek-kevin.webp"
+                src="/images/Logo_Horizontal.webp"
                 alt={`Logo ${site.name}`}
-                width={48}
+                width={199}
                 height={48}
-                className="h-12 w-12"
+                className="h-12 w-auto"
               />
-              <span className="font-display text-lg font-bold">{site.name}</span>
             </Link>
-            <p className="max-w-xs font-display text-base font-bold text-brand-yellow">
-              {site.footer.slogan}
-            </p>
             <p className="max-w-xs text-sm text-white/80">{site.footer.description}</p>
             <p className="max-w-xs text-xs text-white/70">{site.footer.tagline}</p>
           </div>

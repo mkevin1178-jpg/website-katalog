@@ -103,14 +103,14 @@ export default function ProductDetailPage({ params }: { params: Params }) {
       </Container>
 
       <Container className="grid gap-8 pb-12 md:grid-cols-2 md:gap-12">
-        <div className="relative aspect-square w-full overflow-hidden rounded-3xl bg-brand-cream ring-1 ring-black/5">
+        <div className="relative aspect-square w-full overflow-hidden rounded-3xl bg-brand-card p-6 shadow-product ring-1 ring-black/5 sm:p-10">
           <Image
             src={product.image}
             alt={product.name}
             fill
             priority
             sizes="(max-width: 768px) 100vw, 50vw"
-            className="object-cover"
+            className="object-contain p-4 drop-shadow-float sm:p-6"
           />
           {product.featured ? (
             <span className="absolute left-4 top-4 rounded-full bg-brand-yellow px-3 py-1 text-xs font-bold text-neutral-900">

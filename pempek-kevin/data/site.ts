@@ -43,9 +43,10 @@ export const site = {
 
   social: {
     instagram:
-      "https://www.instagram.com/kedaipempekevin_/?srtk=MWM2NXY0cjF0cmp5NA==",
+      "https://www.instagram.com/kedaipempekkevin_?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw==",
     tiktok: "https://www.tiktok.com/@kedaipempekkevin_?_r=1&_t=ZS-9Ak4eUNY7xE",
-    instagramProfile: "https://www.instagram.com/kedaipempekevin_/",
+    instagramProfile:
+      "https://www.instagram.com/kedaipempekkevin_?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw==",
     tiktokProfile: "https://www.tiktok.com/@kedaipempekkevin_/",
   },
 
@@ -61,7 +62,7 @@ export const site = {
     subtitle: "Asli Ikan Tenggiri dari Bogor",
     description:
       "Dibuat secara homemade dengan penuh hati sejak 2009, Pempek Kevin menghadirkan kelezatan pempek khas Palembang menggunakan ikan tenggiri pilihan. Berawal dari resep keluarga, setiap sajian kami hadir untuk menemani momen hangat bersama orang-orang tersayang.",
-    taglineLines: ["LEMAKK NIANN", "OYY!!"],
+    tagline: "Lemak nian oy",
   },
 
   featuredSection: {
@@ -85,10 +86,8 @@ export const site = {
 
   /** Preview katalog produk di beranda. */
   categorySectionTitle: "Temukan Pempek Favoritmu!",
-  categorySectionDescription: [
-    "Mau menikmati pempek sendiri atau bersama keluarga? Temukan beragam pilihan pempek khas Palembang untuk setiap momen.",
-    "Mulai dari pempek signature, paket keluarga, kuliner khas Palembang, hingga frozen food. Pilih favoritmu dan pesan dengan mudah melalui WhatsApp.",
-  ],
+  categorySectionDescription:
+    "Mau menikmati pempek sendiri atau bersama keluarga? Temukan beragam pilihan pempek khas Palembang untuk setiap momen. Mulai dari pempek signature, paket keluarga, kuliner khas Palembang, hingga frozen food. Pilih favoritmu dan pesan dengan mudah melalui WhatsApp.",
 
   gallerySection: {
     title: "Momen di Balik Kelezatan",
@@ -103,20 +102,18 @@ export const site = {
 
   /** Teks footer. */
   footer: {
-    slogan: "LEMAK NIANN OYYY",
     description:
       "Nikmati gurihnya pempek homemade asli ikan tenggiri dengan cita rasa khas Palembang yang dibuat dengan penuh hati sejak 2009. Dari menu favorit hingga sajian untuk keluarga, Pempek Kevin hadir menemani momen kebersamaan dengan kelezatan yang bikin ingin nambah lagi.",
     tagline: "Pempek homemade khas Palembang · Bogor · Sejak 2009",
   },
 
-  // TODO: ganti dengan foto asli (cut-out transparan WebP/PNG untuk hero/dekorasi/CTA).
   assets: {
-    hero: "/images/hero-pempek.webp?v=" + Date.now(),
+    hero: "/images/assets/hero.webp",
     heroAlt: "Aneka pempek Pempek Kevin di atas piring dengan cuko dan mentimun",
     heroDecorations: [
-      "/images/hero/deco-cuka.svg",
-      "/images/hero/deco-cabai.svg",
-      "/images/hero/deco-mentimun.svg",
+      "/images/assets/cuko.webp",
+      "/images/assets/cabe.webp",
+      "/images/assets/timun.webp",
     ],
     story: "/images/20250903_111800.webp",
     storyAlt: "Dokumentasi usaha Pempek Kevin",

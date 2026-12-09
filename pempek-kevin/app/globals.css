@@ -2,10 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: "Thesead";
+  src: url("/fonts/Thesead.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 @layer base {
   :root {
-    --background: #ffffff;
-    --foreground: #171717;
+    --background: #fff7e8;
+    --foreground: #292323;
   }
 
   html {
@@ -49,5 +57,78 @@
 
   .heading-impact {
     @apply font-impact font-black uppercase;
+  }
+
+  .hero-title {
+    font-family: "Thesead", var(--font-quicksand), sans-serif;
+    font-weight: 400;
+  }
+
+  .hero-tagline {
+    font-family: "Thesead", var(--font-quicksand), sans-serif;
+    font-weight: 400;
+  }
+
+  .hero-title-outline {
+    paint-order: stroke fill;
+    -webkit-text-stroke: 2px #ffffff;
+    text-shadow: 0 5px 0 rgba(72, 10, 14, 0.35);
+  }
+
+  @media (min-width: 768px) {
+    .hero-title-outline {
+      -webkit-text-stroke-width: 3px;
+    }
+  }
+
+  .hero-tagline-shadow {
+    text-shadow: 0 4px 0 rgba(72, 10, 14, 0.35);
+  }
+
+  .hero-halftone {
+    background-image: radial-gradient(
+      rgba(247, 191, 54, 0.35) 1.5px,
+      transparent 1.5px
+    );
+    background-size: 16px 16px;
+  }
+
+  .hero-checker {
+    background-image: linear-gradient(
+        45deg,
+        rgba(247, 191, 54, 0.22) 25%,
+        transparent 25%,
+        transparent 75%,
+        rgba(247, 191, 54, 0.22) 75%
+      ),
+      linear-gradient(
+        45deg,
+        rgba(247, 191, 54, 0.22) 25%,
+        transparent 25%,
+        transparent 75%,
+        rgba(247, 191, 54, 0.22) 75%
+      );
+    background-size: 22px 22px;
+    background-position: 0 0, 11px 11px;
+  }
+
+  .hero-float {
+    animation: hero-float 4.4s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-float {
+    animation: none;
   }
 }

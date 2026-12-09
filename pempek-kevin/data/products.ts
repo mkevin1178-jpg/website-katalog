@@ -20,8 +20,10 @@ export type Product = {
   tone?: "red" | "yellow";
 };
 
+const productImage = (file: string) => `/images/assets/PEMPEK/${file}?v=2`;
+
 /** Gambar tile "Semua" di CategoryTabs. */
-export const allCategoryImage = "/images/semua-menu.webp";
+export const allCategoryImage = "/images/assets/hero.webp";
 
 export const categories: {
   value: ProductCategory;
@@ -31,15 +33,23 @@ export const categories: {
   {
     value: "signature",
     label: "Pempek Signature",
-    image: "/images/Pempek-Signature.webp",
+    image: productImage("kapal-selam-jumbo.webp"),
   },
-  { value: "paket", label: "Paket Pempek", image: "/images/Paket-pempek.webp" },
+  {
+    value: "paket",
+    label: "Paket Pempek",
+    image: productImage("paket-serbu.webp"),
+  },
   {
     value: "khas-palembang",
     label: "Kuliner Khas Palembang",
-    image: "/images/kuliner-khas-palembang.webp",
+    image: productImage("tekwan.webp"),
   },
-  { value: "frozen", label: "Frozen Food", image: "/images/frozen-food.webp" },
+  {
+    value: "frozen",
+    label: "Frozen Food",
+    image: productImage("paket-frozen-serbu.webp"),
+  },
 ];
 
 export function categoryLabel(value: ProductCategory): string {
@@ -53,9 +63,9 @@ export const products: Product[] = [
     name: "Kapal Selam Jumbo",
     originalName: "Kapal Selam",
     category: "signature",
-    price: 20000,
+    price: 21000,
     description: "Pempek kapal selam ukuran jumbo.",
-    image: "/images/Kapal-selam-jumbo.webp",
+    image: productImage("kapal-selam-jumbo.webp"),
     featured: true,
   },
   {
@@ -63,69 +73,59 @@ export const products: Product[] = [
     name: "Lenjer Jumbo",
     originalName: "Lenjer Besar",
     category: "signature",
-    price: 20000,
+    price: 21000,
     description:
       "Pempek lenjer ukuran besar, dengan nama asli menu Lenjer Besar.",
-    image: "/images/Lenjer-Jumbo.webp",
+    image: productImage("lenjer-jumbo.webp"),
   },
   {
     slug: "selam-mini",
     name: "Selam Mini",
     originalName: "Selam Kecil",
     category: "signature",
-    price: 5000,
+    price: 6000,
     description:
       "Pempek kapal selam ukuran kecil, dengan nama asli menu Selam Kecil.",
-    image: "/images/selam-mini.webp",
+    image: productImage("selam-mini.webp"),
   },
   {
     slug: "lenjer",
     name: "Lenjer",
     originalName: "Lenjer",
     category: "signature",
-    price: 5000,
+    price: 6000,
     description: "Pempek lenjer klasik berbentuk panjang, nama asli Lenjer.",
-    image: "/images/lenjer.webp",
+    image: productImage("lenjer-mini.webp"),
   },
   {
     slug: "adaan",
     name: "Adaan",
     originalName: "Adaan",
     category: "signature",
-    price: 5000,
+    price: 6000,
     description: "Pempek bulat khas Palembang, nama asli Adaan.",
-    image: "/images/adaan.webp",
+    image: productImage("adaan.webp"),
   },
   {
     slug: "kulit-crispy",
     name: "Kulit Crispy",
     originalName: "Kulit",
     category: "signature",
-    price: 5000,
+    price: 6000,
     description: "Pempek dari kulit ikan, dengan nama asli menu Kulit.",
-    image: "/images/kulit-crispy.webp",
+    image: productImage("kulit-crispy.webp"),
   },
 
   // 2. Kategori Paket Pempek
-  {
-    slug: "paket-keluarga-20-pcs",
-    name: "Paket Keluarga — 20 Pcs",
-    category: "paket",
-    price: 100000,
-    description:
-      "Paket pempek campur isi 20, bisa request varian. Cocok untuk dinikmati bersama keluarga atau rame-rame.",
-    image: "/images/Paket-keluarga.webp",
-    featured: true,
-  },
   {
     slug: "paket-serbu-10-pcs",
     name: "Paket Serbu — 10 Pcs",
     aliases: ["Paket Rame-Rame Tenggiri"],
     category: "paket",
-    price: 50000,
+    price: 60000,
     description:
       "Paket pempek campur isi 10, bisa request varian. Cocok untuk berbagi bersama teman atau keluarga.",
-    image: "/images/Paket-serbu.webp",
+    image: productImage("paket-serbu.webp"),
     featured: true,
   },
   {
@@ -133,10 +133,10 @@ export const products: Product[] = [
     name: "Paket Mini — 5 Pcs",
     aliases: ["Paket Duo Tenggiri"],
     category: "paket",
-    price: 25000,
+    price: 30000,
     description:
       "Paket pempek campur isi 5, bisa request varian. Cocok untuk porsi kecil atau dinikmati berdua.",
-    image: "/images/pempek-mini.webp",
+    image: productImage("paket-serbu.webp"),
     featured: true,
   },
 
@@ -145,35 +145,35 @@ export const products: Product[] = [
     slug: "lenggang",
     name: "Lenggang",
     category: "khas-palembang",
-    price: 15000,
+    price: 16000,
     description: "Hidangan khas Palembang berbahan pempek.",
-    image: "/images/Lenggang.webp",
+    image: productImage("lenggang.webp"),
     featured: true,
   },
   {
     slug: "rujak-mie",
     name: "Rujak Mie",
     category: "khas-palembang",
-    price: 15000,
+    price: 16000,
     description: "Hidangan khas Palembang.",
-    image: "/images/RujakMie.webp",
+    image: productImage("rujak-mie.webp"),
   },
   {
     slug: "tekwan",
     name: "Tekwan",
     category: "khas-palembang",
-    price: 15000,
+    price: 16000,
     description: "Hidangan khas Palembang berupa sajian berkuah.",
-    image: "/images/tekwan.webp",
+    image: productImage("tekwan.webp"),
     featured: true,
   },
   {
     slug: "model",
     name: "Model",
     category: "khas-palembang",
-    price: 15000,
+    price: 16000,
     description: "Hidangan khas Palembang.",
-    image: "/images/Model.webp",
+    image: productImage("model.webp"),
     featured: true,
   },
 
@@ -182,26 +182,25 @@ export const products: Product[] = [
     slug: "paket-frozen-serbu",
     name: "Paket Frozen Serbu",
     category: "frozen",
-    price: 50000,
+    price: 60000,
     description: "Pempek campur beku isi 10, bisa request varian.",
-    image: "/images/paket-frozen-serbu.webp",
+    image: productImage("paket-frozen-serbu.webp"),
   },
   {
     slug: "paket-frozen-mini",
     name: "Paket Frozen Mini",
     category: "frozen",
-    price: 25000,
+    price: 30000,
     description: "Pempek campur beku isi 5, bisa request varian.",
-    image: "/images/paket-frozen-mini.webp",
+    image: productImage("paket-frozen-mini.webp"),
   },
 ];
 
 /** Menu favorit pelanggan sesuai daftar favorit (paket + favorit satuan). */
 export const favoriteSlugs: string[] = [
-  "paket-keluarga-20-pcs",
+  "kapal-selam-jumbo",
   "paket-serbu-10-pcs",
   "paket-mini-5-pcs",
-  "kapal-selam-jumbo",
   "tekwan",
   "model",
   "lenggang",

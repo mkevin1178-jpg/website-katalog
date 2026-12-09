@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
-import BlobPattern from "@/components/ui/BlobPattern";
 import FadeIn from "@/components/ui/FadeIn";
 import SectionTitle from "@/components/ui/SectionTitle";
 import { Product, getFeaturedProducts } from "@/data/products";
@@ -38,15 +37,11 @@ function BentoCard({ product, index }: { product: Product; index: number }) {
 
   return (
     <article
-      className={`relative flex min-h-[260px] flex-col overflow-hidden rounded-3xl p-6 md:min-h-[320px] ${
-        index === 0 ? "md:col-span-5" : "md:col-span-7"
-      } ${
+      className={`relative mb-6 flex min-h-[28rem] flex-col rounded-3xl p-6 md:col-span-6 md:mb-0 md:min-h-[320px] ${
         isRed ? "bg-brand-red text-white" : "bg-brand-yellow text-neutral-900"
       }`}
     >
-      <BlobPattern className={isRed ? "text-white/[0.12]" : "text-black/[0.06]"} />
-
-      <div className="relative z-10 flex flex-1 flex-col md:w-[55%]">
+      <div className="relative z-10 flex flex-1 flex-col md:w-[48%]">
         <h3 className="heading-impact text-2xl leading-none md:text-3xl">
           {product.name}
         </h3>
@@ -54,7 +49,7 @@ function BentoCard({ product, index }: { product: Product; index: number }) {
           {product.description}
         </p>
 
-        <div className="mt-auto flex items-center justify-between gap-3 pt-6">
+        <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-6">
           <p
             className={`font-display text-xl font-bold md:text-2xl ${
               isRed ? "text-white" : "text-brand-red-dark"
@@ -73,14 +68,13 @@ function BentoCard({ product, index }: { product: Product; index: number }) {
         </div>
       </div>
 
-      <div className="relative z-0 mt-6 -mb-12 flex justify-center md:absolute md:inset-y-0 md:-right-6 md:mt-0 md:mb-0 md:block md:w-[55%]">
+      <div className="relative z-0 mx-auto mt-6 -mb-6 aspect-square w-[80%] translate-y-3 md:absolute md:inset-y-0 md:-right-3 md:mt-0 md:mb-0 md:aspect-auto md:h-full md:w-[54%] md:translate-y-0">
         <Image
           src={product.image}
           alt={product.name}
-          width={600}
-          height={600}
+          fill
           sizes="(max-width: 768px) 80vw, 30vw"
-          className="h-auto w-[80%] object-contain object-bottom md:h-full md:w-full"
+          className="object-contain object-bottom md:object-right-bottom"
         />
       </div>
     </article>

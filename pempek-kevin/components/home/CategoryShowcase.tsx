@@ -14,18 +14,11 @@ export default function CategoryShowcase() {
   return (
     <section className="bg-white pb-12 md:pb-16">
       <Container className="space-y-6">
-        <div className="space-y-3">
+        <div className="space-y-3 text-center">
           <SectionTitle>{site.categorySectionTitle}</SectionTitle>
-          <div className="mx-auto max-w-2xl space-y-4 text-center">
-            {site.categorySectionDescription.map((paragraph) => (
-              <p
-                key={paragraph}
-                className="text-pretty text-sm leading-relaxed text-neutral-600 md:text-base"
-              >
-                {paragraph}
-              </p>
-            ))}
-          </div>
+          <p className="mx-auto max-w-2xl text-balance text-pretty text-sm leading-relaxed text-neutral-600 md:text-base">
+            {site.categorySectionDescription}
+          </p>
         </div>
 
         <div className="relative md:mx-auto md:max-w-4xl">

@@ -102,13 +102,13 @@ export default function TentangPage() {
       />
 
       <Container className="grid items-center gap-10 py-12 md:grid-cols-2 md:py-16">
-        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl bg-brand-cream ring-1 ring-black/5">
+        <div className="relative mx-auto aspect-[9/16] w-full max-w-[22rem] overflow-hidden rounded-3xl bg-brand-cream ring-1 ring-black/5 md:mx-0">
           <Image
-            src="/images/gallery/placeholder.svg"
-            alt="Profil usaha Pempek Kevin"
+            src="/images/assets/TENTANG-KAMI/TENTANG-KAMI.webp"
+            alt="Bu Tata, pendiri Pempek Kevin"
             fill
-            sizes="(max-width: 768px) 100vw, 50vw"
-            className="object-cover"
+            sizes="(max-width: 768px) 100vw, 352px"
+            className="object-cover object-center"
           />
         </div>
         <div className="max-w-prose space-y-5">
@@ -128,11 +128,11 @@ export default function TentangPage() {
             menggunakan ikan tenggiri pilihan dan menjaga kualitas rasa, beliau
             membangun Pempek Kevin secara konsisten dari waktu ke waktu.
           </p>
-          <p className="text-pretty text-neutral-600">
+          <blockquote className="rounded-r-2xl border-l-4 border-brand-yellow bg-brand-cream px-4 py-3 text-pretty font-display text-base font-semibold leading-relaxed text-brand-ink">
             Bagi kami, pempek bukan sekadar makanan, melainkan warisan cita rasa
             yang menyatukan keluarga dan menghadirkan kehangatan dalam setiap
             gigitan.
-          </p>
+          </blockquote>
           <Button
             href={buildWhatsAppLink()}
             variant="whatsapp"
@@ -236,17 +236,12 @@ export default function TentangPage() {
           <div className="flex flex-col items-center gap-3 text-center">
             <SectionTitle>Lebih dari Sekadar Pempek</SectionTitle>
           </div>
-          <div className="mx-auto flex max-w-2xl flex-col gap-4">
-            <p className="text-pretty text-neutral-600">
-              Kami percaya makanan dapat mendekatkan orang-orang. Sepiring
-              pempek hangat dan waktu bersama keluarga dapat menciptakan momen
-              sederhana yang berarti.
-            </p>
-            <p className="text-pretty text-neutral-600">
-              Melalui Pempek Kevin, kami ingin berbagi kehangatan, tradisi, dan
-              kebahagiaan dalam setiap kesempatan.
-            </p>
-          </div>
+          <p className="mx-auto max-w-2xl text-center text-pretty leading-relaxed text-neutral-600">
+            Kami percaya makanan dapat mendekatkan orang-orang. Sepiring pempek
+            hangat dan waktu bersama keluarga dapat menciptakan momen sederhana
+            yang berarti. Melalui Pempek Kevin, kami ingin berbagi kehangatan,
+            tradisi, dan kebahagiaan dalam setiap kesempatan.
+          </p>
         </Container>
       </section>
 
@@ -257,17 +252,13 @@ export default function TentangPage() {
               Terima Kasih Telah Menjadi Bagian dari Cerita Kami
             </SectionTitle>
           </div>
-          <div className="mx-auto flex max-w-2xl flex-col gap-4">
-            <p className="text-pretty text-neutral-600">
-              Dari keluarga kami untuk keluarga Anda, terima kasih telah
-              mempercayakan Pempek Kevin sebagai bagian dari momen kebersamaan.
-            </p>
-            <p className="text-pretty text-neutral-600">
-              Kami akan terus menghadirkan pempek homemade berbahan ikan tenggiri
-              pilihan dengan cita rasa khas Palembang yang dapat dinikmati lintas
-              generasi.
-            </p>
-          </div>
+          <p className="mx-auto max-w-2xl text-center text-pretty leading-relaxed text-neutral-600">
+            Dari keluarga kami untuk keluarga Anda, terima kasih telah
+            mempercayakan Pempek Kevin sebagai bagian dari momen kebersamaan.
+            Kami akan terus menghadirkan pempek homemade berbahan ikan tenggiri
+            pilihan dengan cita rasa khas Palembang yang dapat dinikmati lintas
+            generasi.
+          </p>
           <div className="flex justify-center pt-2">
             <Button href="/produk" variant="primary" size="md">
               Jelajahi Menu Kami

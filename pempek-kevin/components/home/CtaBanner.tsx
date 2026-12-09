@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import FadeIn from "@/components/ui/FadeIn";
@@ -11,32 +10,7 @@ export default function CtaBanner() {
       <Container>
         <FadeIn>
           <div className="relative rounded-3xl bg-brand-yellow px-6 py-12 text-center text-neutral-900 sm:px-10 md:py-16">
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute -left-6 -top-6 z-20 w-24 sm:w-32 md:-left-10 md:top-1/2 md:w-44 md:-translate-y-1/2"
-            >
-              <Image
-                src={site.assets.ctaLeft}
-                alt=""
-                width={400}
-                height={400}
-                className="h-auto w-full"
-              />
-            </div>
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute -right-6 bottom-[-1.5rem] z-20 hidden w-32 md:-right-10 md:top-1/2 md:block md:w-44 md:-translate-y-1/2"
-            >
-              <Image
-                src={site.assets.ctaRight}
-                alt=""
-                width={400}
-                height={400}
-                className="h-auto w-full"
-              />
-            </div>
-
-            <div className="relative z-10 mx-auto max-w-2xl">
+            <div className="mx-auto max-w-2xl">
               <h2 className="heading-impact text-3xl leading-none sm:text-4xl md:text-5xl">
                 {site.cta.titleLines.map((line) => (
                   <span key={line} className="block">

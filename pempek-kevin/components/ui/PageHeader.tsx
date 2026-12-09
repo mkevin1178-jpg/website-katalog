@@ -6,15 +6,23 @@ export default function PageHeader({
   title,
   description,
   children,
+  align = "left",
 }: {
   eyebrow?: string;
   title: string;
   description?: ReactNode;
   children?: ReactNode;
+  align?: "left" | "center";
 }) {
+  const centered = align === "center";
+
   return (
     <section className="border-b border-neutral-100 bg-brand-cream">
-      <Container className="space-y-3 py-10 md:py-14">
+      <Container
+        className={`space-y-3 py-10 md:py-14 ${
+          centered ? "flex flex-col items-center text-center" : ""
+        }`}
+      >
         {eyebrow ? (
           <span className="inline-flex items-center rounded-full bg-brand-yellow px-3 py-1 text-xs font-bold uppercase tracking-wide text-neutral-900">
             {eyebrow}
@@ -24,7 +32,11 @@ export default function PageHeader({
           {title}
         </h1>
         {description ? (
-          <div className="max-w-2xl text-pretty text-neutral-600">
+          <div
+            className={`max-w-2xl text-pretty text-neutral-600 ${
+              centered ? "mx-auto text-center" : ""
+            }`}
+          >
             {typeof description === "string" ? <p>{description}</p> : description}
           </div>
         ) : null}

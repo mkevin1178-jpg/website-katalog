@@ -21,7 +21,7 @@ export default function ProductGrid({
 
   return (
     <div
-      className={`grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 lg:gap-5 ${className}`}
+      className={`grid grid-cols-2 gap-x-3 gap-y-12 pt-10 md:grid-cols-3 md:gap-x-4 md:gap-y-14 lg:grid-cols-4 lg:gap-x-5 lg:gap-y-16 ${className}`}
     >
       {products.map((product, index) => (
         <ProductCard

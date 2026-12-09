@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     images: [ogImage.url],
   },
   icons: {
-    icon: "/images/logo-pempek-kevin.webp",
+    icon: "/images/logo.svg",
   },
 };
 
@@ -104,7 +104,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id" className={`${nunito.variable} ${quicksand.variable} ${caveat.variable}`}>
-      <body className="flex min-h-screen flex-col bg-white font-sans text-neutral-900 antialiased">
+      <body className="flex min-h-screen flex-col bg-brand-cream font-sans text-brand-ink antialiased">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

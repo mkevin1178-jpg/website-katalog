@@ -10,20 +10,38 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          yellow: "#FFAE03",
-          red: "#B01F24",
+          red: "#B91925",
           "red-dark": "#9F1C21",
-          cream: "#FFF6E3",
+          "red-halftone": "#B51F28",
+          yellow: "#F7BF36",
+          cream: "#FFF7E8",
+          card: "#FFF5E4",
+          pink: "#CD5056",
+          ink: "#292323",
+          purple: "#5B2468",
         },
       },
       fontFamily: {
         sans: ["var(--font-nunito)", "ui-sans-serif", "system-ui", "sans-serif"],
         display: ["var(--font-quicksand)", "ui-sans-serif", "system-ui", "sans-serif"],
-        impact: ["var(--font-nunito)", "ui-sans-serif", "system-ui", "sans-serif"],
+        impact: [
+          "var(--font-thesead, var(--font-quicksand))",
+          "var(--font-quicksand)",
+          "ui-sans-serif",
+          "system-ui",
+          "sans-serif",
+        ],
         script: ["var(--font-script)", "cursive"],
       },
       maxWidth: {
         content: "72rem",
+      },
+      boxShadow: {
+        product: "0 22px 44px -28px rgba(41, 35, 35, 0.45)",
+        "product-hover": "0 30px 54px -26px rgba(41, 35, 35, 0.5)",
+      },
+      dropShadow: {
+        float: "0 18px 18px rgba(41, 35, 35, 0.28)",
       },
       keyframes: {
         "fade-up": {

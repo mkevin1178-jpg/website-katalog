@@ -20,7 +20,7 @@ export default function GaleriPage() {
         description="Cuplikan produk dan keseharian dapur Pempek Kevin. Klik foto untuk memperbesar."
       />
       <Container className="py-10 md:py-14">
-        <GalleryGrid items={galleryItems} />
+        <GalleryGrid items={galleryItems} eager />
       </Container>
     </>
   );

@@ -34,18 +34,14 @@ export default function ProdukPage({
       <PageHeader
         eyebrow="Katalog"
         title="Temukan Pempek Favoritmu!"
+        align="center"
         description={
-          <>
-            <p>
-              Mau menikmati pempek sendiri atau bersama keluarga? Temukan beragam
-              pilihan pempek khas Palembang untuk setiap momen.
-            </p>
-            <p className="mt-3">
-              Mulai dari pempek signature, paket keluarga, kuliner khas Palembang,
-              hingga frozen food. Pilih favoritmu dan pesan dengan mudah melalui
-              WhatsApp.
-            </p>
-          </>
+          <p>
+            Mau menikmati pempek sendiri atau bersama keluarga? Temukan beragam
+            pilihan pempek khas Palembang untuk setiap momen. Mulai dari pempek
+            signature, paket keluarga, kuliner khas Palembang, hingga frozen food.
+            Pilih favoritmu dan pesan dengan mudah melalui WhatsApp.
+          </p>
         }
       />
       <Container className="py-10 md:py-14">

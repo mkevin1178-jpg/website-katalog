@@ -4,15 +4,47 @@ export type GalleryItem = {
   caption: string;
 };
 
-const PLACEHOLDER = "/images/gallery/placeholder.svg";
+const galleryImage = (file: string) => `/images/assets/galeri/${file}?v=2`;
 
 export const galleryItems: GalleryItem[] = [
-  { src: PLACEHOLDER, alt: "Foto proses pembuatan pempek", caption: "Proses pembuatan pempek" },
-  { src: PLACEHOLDER, alt: "Pempek kapal selam jumbo siap saji", caption: "Kapal Selam Jumbo" },
-  { src: PLACEHOLDER, alt: "Penggilingan ikan segar", caption: "Ikan segar pilihan" },
-  { src: PLACEHOLDER, alt: "Pempek lenjer", caption: "Lenjer & Lenjer Jumbo" },
-  { src: PLACEHOLDER, alt: "Penggorengan pempek adaan", caption: "Proses penggorengan" },
-  { src: PLACEHOLDER, alt: "Kuah cuko untuk pempek", caption: "Kuah cuko khas Palembang" },
-  { src: PLACEHOLDER, alt: "Packing pesanan pelanggan", caption: "Packing pesanan" },
-  { src: PLACEHOLDER, alt: "Paket pempek siap dikirim", caption: "Paket siap dikirim" },
+  {
+    src: galleryImage("pempek.webp"),
+    alt: "Sajian pempek khas Palembang di Pempek Kevin",
+    caption: "Sajian Pempek Kevin",
+  },
+  {
+    src: galleryImage("foto-banner-depan.webp"),
+    alt: "Tampak depan kedai Pempek Kevin",
+    caption: "Tampak Depan Kedai",
+  },
+  {
+    src: galleryImage("foto-bareng.webp"),
+    alt: "Kebersamaan keluarga dan pelanggan Pempek Kevin",
+    caption: "Kebersamaan di Pempek Kevin",
+  },
+  {
+    src: galleryImage("foto-kedai.webp"),
+    alt: "Suasana kedai Pempek Kevin",
+    caption: "Suasana Kedai",
+  },
+  {
+    src: galleryImage("foto-kedai-atas.webp"),
+    alt: "Area atas kedai Pempek Kevin",
+    caption: "Area Atas Kedai",
+  },
+  {
+    src: galleryImage("foto-kedai-bawah.webp"),
+    alt: "Area bawah kedai Pempek Kevin",
+    caption: "Area Bawah Kedai",
+  },
+  {
+    src: galleryImage("foto-kedai2.webp"),
+    alt: "Sudut kedai Pempek Kevin",
+    caption: "Sudut Kedai",
+  },
+  {
+    src: galleryImage("foto-kedai-atas2.webp"),
+    alt: "Area bersantap di Pempek Kevin",
+    caption: "Area Bersantap",
+  },
 ];

@@ -4,7 +4,13 @@ import Image from "next/image";
 import { useCallback, useEffect, useState } from "react";
 import { GalleryItem } from "@/data/gallery";
 
-export default function GalleryGrid({ items }: { items: GalleryItem[] }) {
+export default function GalleryGrid({
+  items,
+  eager = false,
+}: {
+  items: GalleryItem[];
+  eager?: boolean;
+}) {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const active = activeIndex === null ? null : items[activeIndex];
 
@@ -47,6 +53,7 @@ export default function GalleryGrid({ items }: { items: GalleryItem[] }) {
               src={item.src}
               alt={item.alt}
               fill
+              loading={eager ? "eager" : "lazy"}
               sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
               className="object-cover transition-transform duration-300 group-hover:scale-105"
             />
@@ -99,6 +106,7 @@ export default function GalleryGrid({ items }: { items: GalleryItem[] }) {
                 src={active.src}
                 alt={active.alt}
                 fill
+                loading="eager"
                 sizes="(max-width: 768px) 100vw, 768px"
                 className="object-contain"
               />
