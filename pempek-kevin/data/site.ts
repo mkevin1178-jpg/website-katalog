@@ -16,6 +16,7 @@ export const site = {
   // Nomor WhatsApp resmi (format internasional tanpa "+", contoh: 628512xxxxxxx).
   // Bisa dioverride lewat env var NEXT_PUBLIC_WA_NUMBER (lihat .env.example).
   whatsapp: process.env.NEXT_PUBLIC_WA_NUMBER ?? "6285122973291",
+  gofoodUrl: "https://gofood.link/a/Tpgw85y",
   /** Bentuk tampilan nomor (untuk ditulis di halaman, bukan untuk tautan). */
   whatsappDisplay: "0851-2297-3291",
 
