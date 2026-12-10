@@ -1,0 +1,18 @@
+Revisi :
+- Paket serbu yg berada pada tab Produk Unggulan
+Yang Paling Dicari 
+diganti dengan /PEMPEK/paket-serbu.webp dan sesuaikan ukuran nya dengan KAPAL SELAM JUMBO
+- asset seperti cabe, cuko dan timun dipindahkan dari Hero section ke halaman Bawah nya yaitu produk unggulan, dan tambahkan juga ke tab lainnya agar memenuhi beberapa space yg kosong dengan animasi naik turun yg tidak berubah, posisi nya sesuaikan saja sesuai dengan tab yg ada
+- foto galeri yg berada di beranda tambahkan menjadi 8 grid saja, jangan 6 grid
+- pada halaman mobile, sesuaikan foto yg ada pada hero section menjadi tidak terpotonga pada bagian atas nya
+- pada halaman tentang kami tepatnya pada
+Terima Kasih Telah Menjadi Bagian dari Cerita Kami
+Dari keluarga kami untuk keluarga Anda, terima kasih telah mempercayakan Pempek Kevin sebagai bagian dari momen kebersamaan. Kami akan terus menghadirkan pempek homemade berbahan ikan tenggiri pilihan dengan cita rasa khas Palembang yang dapat dinikmati lintas generasi.
+tambahkan card seperti pada halaman beranda yaitu Pesan Sekarang,
+Lebih Mudah!
+Tanya menu, harga, atau langsung pesan lewat WhatsApp — untuk pengiriman luar daerah, silakan hubungi kami terlebih dahulu.
+- tambahkan juga pesan via GoFood yaitu pada link https://gofood.link/a/Tpgw85y . pada link tersebut tambahkan tombol navigasi seperti WhatsApp pada bagian Navigation Menu, Footer dan card : Pesan Sekarang,
+Lebih Mudah!
+Tanya menu, harga, atau langsung pesan lewat WhatsApp — untuk pengiriman luar daerah, silakan hubungi kami terlebih dahulu. gunakan juga logo GoFood sebagai link Navigasi
+- pada tab galeri di caption "Foto produk & proses produksi" ganti menjadi "Foto Produk & Suasana Kedai
+- buat halaman Footer nya menjadi lebih bagus dan rapih secara layout, mungkin tambahkan card pada Navigasi

@@ -1,0 +1,50 @@
+Lanjutkan implementasi revisi Pempek Kevin
+  dari checkpoint terakhir.
+  Baca tasks.md untuk melihat progress dan
+  lanjutkan dari task berikutnya.
+
+
+  Cara Melanjutkan Session
+
+  Ada 2 cara untuk continue:
+
+  Cara 1: Continue dalam Conversation yang
+  Sama (Recommended)
+
+  ✅ Kapan: Jika token masih cukup (after
+  Session 1, kita masih punya ~90,000 tokens)
+  ✅ Bagaimana: Langsung bilang "Lanjut ke
+  Session 2" di chat ini ✅ Keuntungan:
+  - Saya masih ingat semua context
+  - File structure sudah familiar
+  - Continuity terjaga
+
+  Cara 2: Start New Conversation (Jika Token
+  Habis)
+
+  ✅ Kapan: Jika token mendekati limit atau
+  habis ✅ Bagaimana:
+  1. Pastikan semua changes sudah di-commit
+  ke git
+  2. Start new chat/conversation dengan Kiro
+  3. Berikan context singkat:
+
+  Saya sedang melanjutkan implementasi revisi
+  website Pempek Kevin.
+  Session 1 sudah selesai (Phase 1-4
+  complete, Checkpoint 1-2 passed).
+
+  Repository:
+  c:\Users\acern\OneDrive\Documents\WEBSITE-K
+  ATALOG\pempek-kevin
+  Spec location:
+  .kiro/specs/pempek-kevin-visual-revision/
+
+  Tolong baca tasks.md untuk melihat
+  progress, dan lanjutkan dari
+  Phase 5 (Gallery Preview Expansion).
+
+  ✅ Keuntungan:
+  - Fresh token budget (200,000 baru)
+  - Bisa dilakukan kapan saja (tidak ada
+  waiting period)

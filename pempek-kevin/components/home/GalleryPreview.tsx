@@ -10,7 +10,7 @@ export default function GalleryPreview() {
     <section className="bg-brand-cream py-12 md:py-16">
       <Container className="space-y-6">
         <SectionTitle>{site.gallerySection.title}</SectionTitle>
-        <GalleryGrid items={galleryItems.slice(0, 6)} />
+        <GalleryGrid items={galleryItems} />
         <div className="flex justify-center">
           <Button href="/galeri" variant="secondary" size="md">
             {site.gallerySection.ctaLabel}

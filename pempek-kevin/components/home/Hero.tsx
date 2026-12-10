@@ -91,7 +91,7 @@ export default function Hero() {
             fill
             priority
             sizes="(max-width: 768px) 100vw, 50vw"
-            className="object-contain object-right-bottom drop-shadow-[0_22px_30px_rgba(41,35,35,0.32)]"
+            className="object-contain object-[center_top] md:object-right-bottom drop-shadow-[0_22px_30px_rgba(41,35,35,0.32)]"
           />
 
           

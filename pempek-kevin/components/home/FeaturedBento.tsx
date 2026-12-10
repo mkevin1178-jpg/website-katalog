@@ -4,16 +4,46 @@ import Button from "@/components/ui/Button";
 import FadeIn from "@/components/ui/FadeIn";
 import SectionTitle from "@/components/ui/SectionTitle";
 import { Product, getFeaturedProducts } from "@/data/products";
+import FloatingFoodDecor, { type DecorItem } from "@/components/ui/FloatingFoodDecor";
 import { formatRupiah } from "@/lib/format";
 import { site } from "@/data/site";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
+
+const decorItems: DecorItem[] = [
+  {
+    src: "/images/assets/cuko.webp",
+    alt: "Cuko pempek",
+    position: "left-4 top-24 md:left-8 md:top-32",
+    tilt: "-rotate-6",
+    duration: "4.5s",
+    delay: "0s",
+  },
+  {
+    src: "/images/assets/cabe.webp",
+    alt: "Cabai",
+    position: "right-6 top-16 md:right-12 md:top-20",
+    tilt: "rotate-12",
+    duration: "4.2s",
+    delay: "0.8s",
+  },
+  {
+    src: "/images/assets/timun.webp",
+    alt: "Irisan timun",
+    position: "left-8 bottom-20 md:left-16 md:bottom-24",
+    tilt: "rotate-6",
+    duration: "4.8s",
+    delay: "1.2s",
+  },
+];
 
 export default function FeaturedBento() {
   const featured = getFeaturedProducts().slice(0, 2);
 
   return (
-    <section className="bg-white py-12 md:py-16">
-      <Container className="space-y-8">
+    <section className="relative overflow-hidden bg-white py-12 md:py-16">
+      <FloatingFoodDecor items={decorItems} />
+      
+      <Container className="relative z-10 space-y-8">
         <div className="space-y-2 text-center">
           <p className="text-xs font-bold uppercase tracking-wide text-brand-red">
             {site.featuredSection.eyebrow}
