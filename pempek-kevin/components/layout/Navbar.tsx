@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import IconButton from "@/components/ui/IconButton";
+import GoFoodIcon from "@/components/ui/GoFoodIcon";
 import { site } from "@/data/site";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 
@@ -92,8 +93,18 @@ export default function Navbar() {
               size="sm"
             >
               <WhatsAppIcon />
-              Pesan via WhatsApp
+              WhatsApp
             </Button>
+            <a
+              href={site.gofoodUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-9 items-center gap-1.5 rounded-full bg-[#E8142A] px-4 text-xs font-bold text-white transition-colors hover:bg-[#C91023]"
+              aria-label="Pesan via GoFood"
+            >
+              <GoFoodIcon size={16} />
+              <span>GoFood</span>
+            </a>
           </div>
 
           <div className="ml-auto flex items-center gap-1 md:hidden">
@@ -105,6 +116,15 @@ export default function Navbar() {
               className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#25D366] text-neutral-900 transition-colors hover:bg-[#1EBE5A]"
             >
               <WhatsAppIcon size={20} />
+            </a>
+            <a
+              href={site.gofoodUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Pesan via GoFood"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#E8142A] text-white transition-colors hover:bg-[#C91023]"
+            >
+              <GoFoodIcon size={20} />
             </a>
             <IconButton
               aria-label={searchOpen ? "Tutup pencarian" : "Cari produk"}
@@ -186,9 +206,9 @@ export default function Navbar() {
                 </li>
               ))}
             </ul>
-            <div className="mt-3">
+            <div className="mt-3 space-y-2">
               <Button
-              href={buildWhatsAppLink()}
+                href={buildWhatsAppLink()}
                 variant="whatsapp"
                 size="md"
                 className="w-full"
@@ -196,6 +216,16 @@ export default function Navbar() {
                 <WhatsAppIcon />
                 Pesan via WhatsApp
               </Button>
+              <a
+                href={site.gofoodUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full bg-[#E8142A] px-6 font-bold text-white transition-colors hover:bg-[#C91023]"
+                aria-label="Pesan via GoFood"
+              >
+                <GoFoodIcon size={18} />
+                <span>Pesan via GoFood</span>
+              </a>
             </div>
           </Container>
         </div>
