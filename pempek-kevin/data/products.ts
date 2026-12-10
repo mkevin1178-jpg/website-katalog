@@ -136,7 +136,7 @@ export const products: Product[] = [
     price: 30000,
     description:
       "Paket pempek campur isi 5, bisa request varian. Cocok untuk porsi kecil atau dinikmati berdua.",
-    image: productImage("paket-serbu.webp"),
+    image: productImage("paket-mini.webp"),
     featured: true,
   },
 
