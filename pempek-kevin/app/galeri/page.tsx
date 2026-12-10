@@ -16,7 +16,7 @@ export default function GaleriPage() {
     <>
       <PageHeader
         eyebrow="Galeri"
-        title="Foto produk & proses produksi"
+        title="Foto Produk & Suasana Kedai"
         description="Cuplikan produk dan keseharian dapur Pempek Kevin. Klik foto untuk memperbesar."
       />
       <Container className="py-10 md:py-14">
