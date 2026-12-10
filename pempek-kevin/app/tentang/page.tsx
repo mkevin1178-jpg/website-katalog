@@ -6,6 +6,7 @@ import Badge from "@/components/ui/Badge";
 import Timeline, { TimelineItem } from "@/components/tentang/Timeline";
 import VideoEmbed from "@/components/tentang/VideoEmbed";
 import Button from "@/components/ui/Button";
+import GoFoodIcon from "@/components/ui/GoFoodIcon";
 import { site } from "@/data/site";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 import { pageMetadata } from "@/lib/metadata";
@@ -263,6 +264,34 @@ export default function TentangPage() {
             <Button href="/produk" variant="primary" size="md">
               Jelajahi Menu Kami
             </Button>
+          </div>
+        </Container>
+      </section>
+
+      <section className="bg-brand-cream py-12 md:py-16">
+        <Container>
+          <div className="mx-auto max-w-3xl rounded-3xl bg-brand-yellow px-6 py-12 text-center text-neutral-900 sm:px-10 md:py-16">
+            <h2 className="heading-impact text-3xl leading-none sm:text-4xl md:text-5xl">
+              Pesan Sekarang, Lebih Mudah!
+            </h2>
+            <p className="mx-auto mt-4 max-w-xl text-pretty text-sm text-neutral-700 sm:text-base">
+              {site.cta.sentence}
+            </p>
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+              <Button href={buildWhatsAppLink()} variant="whatsapp" size="lg">
+                Pesan via WhatsApp
+              </Button>
+              <a
+                href={site.gofoodUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-12 items-center gap-2 rounded-full bg-[#E8142A] px-8 font-bold text-white transition-colors hover:bg-[#C91023]"
+                aria-label="Pesan via GoFood"
+              >
+                <GoFoodIcon size={18} />
+                <span>GoFood</span>
+              </a>
+            </div>
           </div>
         </Container>
       </section>
