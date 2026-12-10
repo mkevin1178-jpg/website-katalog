@@ -111,6 +111,7 @@ export const site = {
   assets: {
     hero: "/images/assets/hero.webp",
     heroAlt: "Aneka pempek Pempek Kevin di atas piring dengan cuko dan mentimun",
+    /** @deprecated Decorations migrated to FloatingFoodDecor component */
     heroDecorations: [
       "/images/assets/cuko.webp",
       "/images/assets/cabe.webp",
