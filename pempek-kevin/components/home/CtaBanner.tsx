@@ -1,6 +1,7 @@
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import FadeIn from "@/components/ui/FadeIn";
+import GoFoodIcon from "@/components/ui/GoFoodIcon";
 import { site } from "@/data/site";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 
@@ -21,15 +22,25 @@ export default function CtaBanner() {
               <p className="mx-auto mt-4 max-w-xl text-pretty text-sm text-neutral-700 sm:text-base">
                 {site.cta.sentence}
               </p>
-              <div className="mt-6 flex justify-center">
+              <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
                 <Button
                   href={buildWhatsAppLink()}
                   variant="whatsapp"
                   size="lg"
                 >
                   <WhatsAppIcon />
-                  Pesan via WhatsApp
+                  WhatsApp
                 </Button>
+                <a
+                  href={site.gofoodUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-12 items-center gap-2 rounded-full bg-[#E8142A] px-8 font-bold text-white transition-colors hover:bg-[#C91023]"
+                  aria-label="Pesan via GoFood"
+                >
+                  <GoFoodIcon size={18} />
+                  <span>GoFood</span>
+                </a>
               </div>
             </div>
           </div>
