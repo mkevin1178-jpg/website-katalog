@@ -6,29 +6,7 @@ import Button from "@/components/ui/Button";
 import HeroBlob from "@/components/ui/HeroBlob";
 import { site } from "@/data/site";
 
-const decorationStyles = [
-  {
-    position:
-      "left-[2%] bottom-[10%] w-14 sm:w-16 md:left-[-1%] md:bottom-[12%] md:w-24",
-    tilt: "-rotate-6",
-    duration: "4.8s",
-    delay: "0s",
-  },
-  {
-    position:
-      "right-[7%] top-[8%] w-12 sm:w-14 md:right-[6%] md:top-[9%] md:w-20",
-    tilt: "rotate-[16deg]",
-    duration: "4.2s",
-    delay: "0.8s",
-  },
-  {
-    position:
-      "right-[7%] bottom-[4%] w-16 sm:w-20 md:right-[5%] md:bottom-[5%] md:w-24",
-    tilt: "rotate-[18deg]",
-    duration: "4.5s",
-    delay: "1.4s",
-  },
-];
+
 
 export default function Hero() {
   const reduce = useReducedMotion();
@@ -116,58 +94,7 @@ export default function Hero() {
             className="object-contain object-right-bottom drop-shadow-[0_22px_30px_rgba(41,35,35,0.32)]"
           />
 
-          {site.assets.heroDecorations.map((src, index) => {
-            const style =
-              decorationStyles[index % decorationStyles.length];
-            const alt =
-              index === 0
-                ? "Cuko pempek"
-                : index === 1
-                  ? "Cabai"
-                  : "Irisan timun";
-
-            return (
-              <div
-                key={src}
-                aria-hidden="true"
-                className={`hero-float pointer-events-none absolute z-20 ${style.position}`}
-                style={{
-                  animationDuration: style.duration,
-                  animationDelay: style.delay,
-                }}
-              >
-                {index === 2 ? (
-                  <span className="relative block aspect-square w-full">
-                    <Image
-                      src={src}
-                      alt={alt}
-                      width={300}
-                      height={300}
-                      sizes="120px"
-                      className={`absolute inset-0 h-full w-full object-contain drop-shadow-[0_10px_14px_rgba(41,35,35,0.22)] ${style.tilt}`}
-                    />
-                    <Image
-                      src={src}
-                      alt=""
-                      width={300}
-                      height={300}
-                      sizes="90px"
-                      className="absolute -bottom-2 left-[10%] h-auto w-[72%] -rotate-[14deg] object-contain drop-shadow-[0_8px_12px_rgba(41,35,35,0.18)]"
-                    />
-                  </span>
-                ) : (
-                  <Image
-                    src={src}
-                    alt={alt}
-                    width={300}
-                    height={300}
-                    sizes="120px"
-                    className={`h-auto w-full object-contain drop-shadow-[0_10px_14px_rgba(41,35,35,0.22)] ${style.tilt}`}
-                  />
-                )}
-              </div>
-            );
-          })}
+          
         </motion.div>
       </div>
     </section>
