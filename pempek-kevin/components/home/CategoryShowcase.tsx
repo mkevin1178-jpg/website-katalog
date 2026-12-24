@@ -3,8 +3,30 @@ import Link from "next/link";
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 import Button from "@/components/ui/Button";
+import FloatingFoodDecor, { type DecorItem } from "@/components/ui/FloatingFoodDecor";
 import { categories, products } from "@/data/products";
 import { site } from "@/data/site";
+
+const decorItems: DecorItem[] = [
+  {
+    src: "/images/assets/cabe.webp",
+    alt: "Cabai",
+    position: "left-3 top-24",
+    tilt: "-rotate-12",
+    duration: "5.1s",
+    delay: "0.7s",
+    size: "hidden w-12 xl:block xl:w-14",
+  },
+  {
+    src: "/images/assets/cuko.webp",
+    alt: "Cuko pempek",
+    position: "right-3 bottom-10",
+    tilt: "rotate-12",
+    duration: "4.3s",
+    delay: "1.6s",
+    size: "hidden w-12 xl:block xl:w-14",
+  },
+];
 
 export default function CategoryShowcase() {
   const availableCategories = categories.filter((category) =>
@@ -12,8 +34,9 @@ export default function CategoryShowcase() {
   );
 
   return (
-    <section className="bg-white pb-12 md:pb-16">
-      <Container className="space-y-6">
+    <section className="relative overflow-hidden bg-white pb-12 md:pb-16">
+      <FloatingFoodDecor items={decorItems} />
+      <Container className="relative z-10 space-y-6">
         <div className="space-y-3 text-center">
           <SectionTitle>{site.categorySectionTitle}</SectionTitle>
           <p className="mx-auto max-w-2xl text-balance text-pretty text-sm leading-relaxed text-neutral-600 md:text-base">

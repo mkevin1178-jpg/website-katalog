@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import Container from "@/components/ui/Container";
 import PageHeader from "@/components/ui/PageHeader";
 import ProductCatalog from "@/components/produk/ProductCatalog";
+import FloatingFoodDecor, { type DecorItem } from "@/components/ui/FloatingFoodDecor";
 import { products } from "@/data/products";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -20,6 +21,27 @@ export const metadata = pageMetadata({
  * sehingga seluruh daftar produk tetap terbaca mesin pencari tanpa perlu
  * menunggu JavaScript. Default filter tetap "Semua".
  */
+const headerDecor: DecorItem[] = [
+  {
+    src: "/images/assets/cabe.webp",
+    alt: "Cabai",
+    position: "left-3 top-6",
+    tilt: "-rotate-12",
+    duration: "4.7s",
+    delay: "0.3s",
+    size: "hidden w-12 xl:block xl:w-16",
+  },
+  {
+    src: "/images/assets/timun.webp",
+    alt: "Irisan timun",
+    position: "right-4 bottom-4",
+    tilt: "rotate-6",
+    duration: "5.3s",
+    delay: "1.4s",
+    size: "hidden w-12 xl:block xl:w-16",
+  },
+];
+
 export default function ProdukPage({
   searchParams,
 }: {
@@ -43,7 +65,9 @@ export default function ProdukPage({
             Pilih favoritmu dan pesan dengan mudah melalui WhatsApp.
           </p>
         }
-      />
+      >
+        <FloatingFoodDecor items={headerDecor} />
+      </PageHeader>
       <Container className="py-10 md:py-14">
         <Suspense
           fallback={

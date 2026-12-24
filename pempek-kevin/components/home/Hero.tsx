@@ -81,7 +81,7 @@ export default function Hero() {
           initial={reduce ? false : { y: 24, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.6, delay: reduce ? 0 : 0.15, ease: "easeOut" }}
-          className="relative mx-auto mt-6 aspect-[868/866] w-[84%] max-w-[340px] md:mt-0 md:aspect-auto md:h-full md:min-h-[600px] md:w-full md:max-w-none lg:min-h-[660px]"
+          className="relative mx-auto mt-6 aspect-[868/866] w-[84%] max-w-[340px] md:absolute md:bottom-[-88px] md:left-1/2 md:right-[-70px] md:top-0 md:mt-0 md:aspect-auto md:h-auto md:w-auto md:max-w-none lg:bottom-[-96px] lg:right-[-84px]"
         >
           <HeroBlob className="-right-[2%] -top-[3%] h-[106%] w-[108%]" />
 
@@ -90,7 +90,7 @@ export default function Hero() {
             alt="Pempek Kapal Selam Jumbo Pempek Kevin lengkap dengan piring, cuko, dan mentimun"
             fill
             priority
-            sizes="(max-width: 767px) 84vw, (max-width: 1023px) 50vw, 50vw"
+            sizes="(max-width: 767px) 84vw, (max-width: 1023px) 60vw, 55vw"
             className="object-contain object-center md:object-right-bottom drop-shadow-[0_22px_30px_rgba(41,35,35,0.32)]"
           />
 

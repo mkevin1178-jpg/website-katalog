@@ -45,8 +45,8 @@ export default function Footer() {
       </div>
 
       <Container className="relative z-10 pb-10 pt-10 sm:pt-14 lg:pt-16">
-        <div className="relative z-20 mx-auto max-w-[1020px]">
-          <div className="relative rounded-[30px] bg-[#FFF2D8] text-[#720B14] shadow-[0_24px_60px_-30px_rgba(41,35,35,0.24)] ring-1 ring-[#8D0E18]/5 sm:rounded-[34px] md:min-h-[280px] lg:min-h-[325px]">
+        <div className="relative z-20 mx-auto max-w-[910px]">
+          <div className="relative rounded-[30px] bg-[#FFF2D8] text-[#720B14] shadow-[0_24px_60px_-30px_rgba(41,35,35,0.24)] ring-1 ring-[#8D0E18]/5 sm:rounded-[34px] md:min-h-[250px] lg:min-h-[270px]">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-0 overflow-hidden rounded-[30px] sm:rounded-[34px]"
@@ -55,18 +55,18 @@ export default function Footer() {
               <div className="hero-halftone absolute right-6 top-6 h-24 w-24 opacity-40" />
             </div>
 
-            <div className="relative z-10 mx-auto -mt-8 mb-1 w-[76%] max-w-[260px] sm:max-w-[300px] md:absolute md:-bottom-6 md:-left-4 md:mb-0 md:mt-0 md:h-[min(calc(100%+1.5rem),330px)] md:w-auto md:max-w-none lg:-bottom-7 lg:-left-7 lg:h-[calc(100%+1.75rem)]">
+            <div className="relative z-10 mx-auto -mt-8 mb-1 w-[76%] max-w-[260px] sm:max-w-[300px] md:absolute md:-bottom-5 md:-left-5 md:mb-0 md:mt-0 md:h-[min(calc(100%+1.25rem),290px)] md:w-auto md:max-w-none lg:-left-6 lg:h-[calc(100%+1.25rem)]">
               <Image
                 src="/images/assets/PEMPEK/kapal-selam-jumbo.webp"
                 alt="Pempek Kapal Selam Jumbo Pempek Kevin lengkap dengan piring, cuko, dan mentimun"
                 width={868}
                 height={866}
-                sizes="(max-width: 767px) 76vw, (max-width: 1023px) 330px, 380px"
+                sizes="(max-width: 767px) 76vw, (max-width: 1023px) 290px, 310px"
                 className="h-auto w-full object-contain drop-shadow-[0_18px_28px_rgba(72,10,14,0.22)] md:h-full md:w-auto md:max-w-none"
               />
             </div>
 
-            <div className="relative z-10 flex flex-col justify-center px-6 pb-7 pt-2 text-center md:min-h-[280px] md:pl-[48%] md:pr-8 md:py-6 md:text-left lg:min-h-[325px] lg:pl-[38%] lg:pr-10">
+            <div className="relative z-10 flex flex-col justify-center px-6 pb-7 pt-2 text-center md:min-h-[250px] md:pl-[44%] md:pr-7 md:py-5 md:text-left lg:min-h-[270px] lg:pl-[37%] lg:pr-8">
               <span className="inline-block -rotate-2 font-script text-2xl text-[#8D0E18]">
                 Homemade Since 2009
               </span>
@@ -148,12 +148,15 @@ export default function Footer() {
               </p>
               <div className="flex items-start gap-3">
                 <ClockIcon />
-                <div className="space-y-1">
+                <div className="space-y-1.5">
                   {site.openingHours.map((item) => (
-                    <p key={item.day}>
-                      <span className="font-semibold text-white">{item.day}:</span>{" "}
-                      {item.hours}
-                    </p>
+                    <div
+                      key={item.day}
+                      className="grid grid-cols-[6.5rem_1fr] items-baseline gap-x-4"
+                    >
+                      <span className="font-bold text-white">{item.day}</span>
+                      <span className="tabular-nums">{item.hours}</span>
+                    </div>
                   ))}
                 </div>
               </div>

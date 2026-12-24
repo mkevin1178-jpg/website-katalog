@@ -13,26 +13,29 @@ const decorItems: DecorItem[] = [
   {
     src: "/images/assets/cuko.webp",
     alt: "Cuko pempek",
-    position: "left-4 top-24 md:left-8 md:top-32",
+    position: "left-1 top-16 xl:left-2",
     tilt: "-rotate-6",
     duration: "4.5s",
     delay: "0s",
+    size: "hidden w-12 xl:block xl:w-16",
   },
   {
     src: "/images/assets/cabe.webp",
     alt: "Cabai",
-    position: "right-6 top-16 md:right-12 md:top-20",
+    position: "right-0 top-14 xl:right-1",
     tilt: "rotate-12",
     duration: "4.2s",
     delay: "0.8s",
+    size: "hidden w-12 xl:block xl:w-14",
   },
   {
     src: "/images/assets/timun.webp",
     alt: "Irisan timun",
-    position: "left-8 bottom-20 md:left-16 md:bottom-24",
+    position: "left-2 bottom-12 xl:left-3",
     tilt: "rotate-6",
     duration: "4.8s",
     delay: "1.2s",
+    size: "hidden w-12 xl:block xl:w-14",
   },
 ];
 

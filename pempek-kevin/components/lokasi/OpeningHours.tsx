@@ -8,8 +8,10 @@ export default function OpeningHours({ hours }: { hours: readonly OpeningHour[] 
           key={item.day}
           className="flex items-center justify-between gap-4 px-4 py-3 text-sm"
         >
-          <span className="font-semibold text-neutral-800">{item.day}</span>
-          <span className="text-neutral-600">{item.hours}</span>
+          <span className="font-bold text-neutral-900">{item.day}</span>
+          <span className="font-medium tabular-nums text-neutral-600">
+            {item.hours}
+          </span>
         </li>
       ))}
     </ul>

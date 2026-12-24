@@ -3,6 +3,7 @@ import PageHeader from "@/components/ui/PageHeader";
 import Button from "@/components/ui/Button";
 import MapEmbed from "@/components/lokasi/MapEmbed";
 import OpeningHours from "@/components/lokasi/OpeningHours";
+import FloatingFoodDecor, { type DecorItem } from "@/components/ui/FloatingFoodDecor";
 import { site, addressFull } from "@/data/site";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 import { pageMetadata } from "@/lib/metadata";
@@ -14,6 +15,27 @@ export const metadata = pageMetadata({
   path: "/lokasi",
 });
 
+const headerDecor: DecorItem[] = [
+  {
+    src: "/images/assets/timun.webp",
+    alt: "Irisan timun",
+    position: "right-5 top-4",
+    tilt: "-rotate-6",
+    duration: "4.9s",
+    delay: "0.9s",
+    size: "hidden w-12 xl:block xl:w-16",
+  },
+  {
+    src: "/images/assets/cuko.webp",
+    alt: "Cuko pempek",
+    position: "left-4 bottom-4",
+    tilt: "rotate-12",
+    duration: "5.6s",
+    delay: "0.2s",
+    size: "hidden w-12 xl:block xl:w-14",
+  },
+];
+
 export default function LokasiPage() {
   return (
     <>
@@ -21,7 +43,9 @@ export default function LokasiPage() {
         eyebrow="Lokasi"
         title="Temukan kami di Bogor"
         description="Kunjungi atau hubungi Pempek Kevin di Taman Yasmin Sektor 7, Bogor. Untuk pesanan luar kota, silakan hubungi WhatsApp kami terlebih dahulu."
-      />
+      >
+        <FloatingFoodDecor items={headerDecor} />
+      </PageHeader>
 
       <Container className="grid gap-8 py-10 md:grid-cols-2 md:py-14">
         <div className="space-y-6">

@@ -50,14 +50,14 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-40 bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/80">
       <Container>
-        <nav className="flex h-16 items-center gap-2 md:gap-4">
+        <nav className="flex h-16 items-center gap-2 md:gap-2 lg:gap-4">
           <Link href="/" className="flex shrink-0 items-center gap-2 py-1">
             <Image
               src="/images/Logo_Horizontal.webp"
               alt={`Logo ${site.name}`}
               width={144}
               height={35}
-              className="h-9 w-auto"
+              className="h-8 w-auto sm:h-9"
             />
           </Link>
 
@@ -66,7 +66,7 @@ export default function Navbar() {
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className={`rounded-full px-3 py-2 text-xs font-semibold transition-colors ${
+                  className={`rounded-full px-2 py-2 text-xs font-semibold transition-colors lg:px-3 ${
                     isActive(link.href)
                       ? "bg-brand-red/10 text-brand-red"
                       : "text-neutral-700 hover:bg-neutral-100 hover:text-brand-red"
@@ -79,7 +79,7 @@ export default function Navbar() {
             ))}
           </ul>
 
-          <div className="ml-auto hidden items-center gap-2 md:flex">
+          <div className="ml-auto hidden items-center gap-1.5 md:flex lg:gap-2">
             <IconButton
               aria-label={searchOpen ? "Tutup pencarian" : "Cari produk"}
               aria-expanded={searchOpen}
@@ -91,6 +91,7 @@ export default function Navbar() {
               href={buildWhatsAppLink()}
               variant="whatsapp"
               size="sm"
+              className="!px-2.5 lg:!px-4"
             >
               <WhatsAppIcon />
               WhatsApp
@@ -99,7 +100,7 @@ export default function Navbar() {
               href={site.gofoodUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-9 items-center gap-1.5 rounded-full bg-[#E8142A] px-4 text-xs font-bold text-white transition-colors hover:bg-[#C91023]"
+              className="inline-flex h-9 items-center gap-1.5 rounded-full bg-[#E8142A] px-3 text-xs font-bold text-white transition-colors hover:bg-[#C91023] lg:px-4"
               aria-label="Pesan via GoFood"
             >
               <GoFoodIcon size={16} />
@@ -113,7 +114,7 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Pesan via WhatsApp"
-              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#25D366] text-neutral-900 transition-colors hover:bg-[#1EBE5A]"
+              className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#25D366] text-neutral-900 transition-colors hover:bg-[#1EBE5A] sm:h-11 sm:w-11"
             >
               <WhatsAppIcon size={20} />
             </a>
@@ -122,7 +123,7 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Pesan via GoFood"
-              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#E8142A] text-white transition-colors hover:bg-[#C91023]"
+              className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E8142A] text-white transition-colors hover:bg-[#C91023] sm:h-11 sm:w-11"
             >
               <GoFoodIcon size={20} />
             </a>
@@ -136,7 +137,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setOpen((prev) => !prev)}
-              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-brand-red hover:bg-brand-red/10"
+              className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-brand-red hover:bg-brand-red/10 sm:h-11 sm:w-11"
               aria-label={open ? "Tutup menu" : "Buka menu"}
               aria-expanded={open}
               aria-controls="mobile-menu"

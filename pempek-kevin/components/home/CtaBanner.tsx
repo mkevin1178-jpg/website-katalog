@@ -2,16 +2,39 @@ import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import FadeIn from "@/components/ui/FadeIn";
 import GoFoodIcon from "@/components/ui/GoFoodIcon";
+import FloatingFoodDecor, { type DecorItem } from "@/components/ui/FloatingFoodDecor";
 import { site } from "@/data/site";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
+
+const decorItems: DecorItem[] = [
+  {
+    src: "/images/assets/cuko.webp",
+    alt: "Cuko pempek",
+    position: "left-8 top-6",
+    tilt: "-rotate-12",
+    duration: "4.6s",
+    delay: "0.3s",
+    size: "hidden w-14 lg:block lg:w-16 xl:w-20",
+  },
+  {
+    src: "/images/assets/cabe.webp",
+    alt: "Cabai",
+    position: "right-8 bottom-6",
+    tilt: "rotate-12",
+    duration: "5.2s",
+    delay: "1.1s",
+    size: "hidden w-12 lg:block lg:w-14 xl:w-16",
+  },
+];
 
 export default function CtaBanner() {
   return (
     <section className="overflow-hidden bg-white pb-16 pt-12 md:pb-20 md:pt-16">
       <Container>
         <FadeIn>
-          <div className="relative rounded-3xl bg-brand-yellow px-6 py-12 text-center text-neutral-900 sm:px-10 md:py-16">
-            <div className="mx-auto max-w-2xl">
+          <div className="relative overflow-hidden rounded-3xl bg-brand-yellow px-6 py-12 text-center text-neutral-900 sm:px-10 md:py-16">
+            <FloatingFoodDecor items={decorItems} />
+            <div className="relative z-10 mx-auto max-w-2xl">
               <h2 className="heading-impact text-3xl leading-none sm:text-4xl md:text-5xl">
                 {site.cta.titleLines.map((line) => (
                   <span key={line} className="block">

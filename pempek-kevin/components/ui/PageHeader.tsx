@@ -17,7 +17,7 @@ export default function PageHeader({
   const centered = align === "center";
 
   return (
-    <section className="border-b border-neutral-100 bg-brand-cream">
+    <section className="relative overflow-hidden border-b border-neutral-100 bg-brand-cream">
       <Container
         className={`space-y-3 py-10 md:py-14 ${
           centered ? "flex flex-col items-center text-center" : ""
