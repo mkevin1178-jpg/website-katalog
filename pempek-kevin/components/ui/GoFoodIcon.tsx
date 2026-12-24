@@ -8,7 +8,7 @@ interface GoFoodIconProps {
 export default function GoFoodIcon({ size = 20, className = "" }: GoFoodIconProps) {
   return (
     <Image
-      src="/images/assets/Vector-CTA/logo-gofood-baru.webp"
+      src="/images/assets/Vector-CTA/logo-gojek.webp"
       alt=""
       width={size}
       height={size}

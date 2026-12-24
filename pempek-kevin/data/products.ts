@@ -20,7 +20,9 @@ export type Product = {
   tone?: "red" | "yellow";
 };
 
-const productImage = (file: string) => `/images/assets/PEMPEK/${file}?v=2`;
+const productImage = (file: string, version = 2) =>
+  `/images/assets/PEMPEK/${file}?v=${version}`;
+const paketSerbuImage = productImage("paket-serbu.webp", 3);
 
 /** Gambar tile "Semua" di CategoryTabs. */
 export const allCategoryImage = "/images/assets/hero.webp";
@@ -38,7 +40,7 @@ export const categories: {
   {
     value: "paket",
     label: "Paket Pempek",
-    image: productImage("paket-serbu.webp"),
+    image: paketSerbuImage,
   },
   {
     value: "khas-palembang",
@@ -125,7 +127,7 @@ export const products: Product[] = [
     price: 60000,
     description:
       "Paket pempek campur isi 10, bisa request varian. Cocok untuk berbagi bersama teman atau keluarga.",
-    image: productImage("paket-serbu.webp"),
+    image: paketSerbuImage,
     featured: true,
   },
   {
