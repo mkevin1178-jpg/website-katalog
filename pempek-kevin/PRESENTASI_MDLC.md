@@ -264,7 +264,7 @@ Memastikan semua fungsi berjalan benar di berbagai kondisi.
 Mendistribusikan produk multimedia ke pengguna akhir mencakup dua hal: **channel hosting** (di mana website tinggal) dan **channel penyebaran** (bagaimana orang menemukannya).
 
 ### Status Hosting Saat Ini
-- 🌐 **URL sementara:** `https://website-katalog-2.vercel.app`
+- 🌐 **URL sementara:** `https://pempek-kevin.vercel.app`
 - ⚡ **Platform:** Vercel free tier (auto-deploy dari Git, CDN global, SSL otomatis)
 - 🗺️ **Sitemap:** `/sitemap.xml` sudah tersedia
 - 🤖 **Robots.txt:** sudah dikonfigurasi untuk crawler

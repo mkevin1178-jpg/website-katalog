@@ -6,7 +6,7 @@
 Melakukan penyempurnaan tampilan dan pengalaman pengguna pada website Pempek Kevin berdasarkan daftar revisi terbaru. Fokus perubahan adalah ketepatan aset produk, konsistensi ornamen visual, responsivitas mobile, kelengkapan jalur pemesanan WhatsApp dan GoFood, galeri, serta kerapian footer.
 
 ### Scope
-Revisi ini mencakup 8 area perbaikan pada website Next.js App Router yang sudah berjalan di https://website-katalog-2.vercel.app. Perubahan harus mengikuti struktur, TypeScript, Tailwind CSS, Framer Motion, komponen, token warna, dan pola desain yang sudah digunakan. Ini bukan redesign total.
+Revisi ini mencakup 8 area perbaikan pada website Next.js App Router yang sudah berjalan di https://pempek-kevin.vercel.app. Perubahan harus mengikuti struktur, TypeScript, Tailwind CSS, Framer Motion, komponen, token warna, dan pola desain yang sudah digunakan. Ini bukan redesign total.
 
 **In Scope:**
 - Koreksi path gambar produk Paket Serbu dan Paket Mini
