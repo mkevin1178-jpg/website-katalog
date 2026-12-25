@@ -47,7 +47,7 @@ export default function LokasiPage() {
         <FloatingFoodDecor items={headerDecor} />
       </PageHeader>
 
-      <Container className="grid gap-8 py-10 md:grid-cols-2 md:py-14">
+      <Container className="grid items-start gap-6 py-8 md:grid-cols-2 md:py-10">
         <div className="space-y-6">
           <div className="space-y-2">
             <h2 className="font-display text-xl font-bold text-neutral-900">
@@ -97,12 +97,12 @@ export default function LokasiPage() {
           </div>
         </div>
 
-        <div className="space-y-3">
+        <div className="space-y-2">
           <MapEmbed
             src={site.maps.embedUrl}
             title={`Peta lokasi ${site.name}`}
           />
-          <p className="text-xs text-neutral-500">
+          <p className="text-justify text-xs text-neutral-500">
             Titik peta diarahkan ke alamat Taman Yasmin Sektor 7, Jl. Bambu
             Apus Raya No. 40, Bogor. Gunakan tombol &ldquo;Buka di Google
             Maps&rdquo; untuk Navigasi.

@@ -62,7 +62,7 @@ export default function Hero() {
               {site.hero.subtitle}
             </p>
 
-            <p className="mx-auto mt-5 max-w-lg text-pretty text-sm leading-relaxed text-white/80 md:mx-0 md:text-base">
+            <p className="mx-auto mt-5 max-w-lg text-pretty text-sm leading-relaxed text-white/80 md:mx-0 md:text-justify md:text-base">
               {site.hero.description}
             </p>
 

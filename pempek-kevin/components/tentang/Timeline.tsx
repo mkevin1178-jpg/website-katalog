@@ -38,7 +38,7 @@ export default function Timeline({ items }: { items: TimelineItem[] }) {
               <h3 className="heading-impact mt-1 text-base leading-tight text-neutral-900">
                 {item.title}
               </h3>
-              <p className="mt-2 max-w-prose text-pretty text-sm leading-relaxed text-neutral-600">
+              <p className="mt-2 max-w-prose text-pretty text-justify text-sm leading-relaxed text-neutral-600">
                 {item.description}
               </p>
             </div>

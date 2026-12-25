@@ -78,7 +78,7 @@ function BentoCard({ product, index }: { product: Product; index: number }) {
         <h3 className="heading-impact text-2xl leading-none md:text-3xl">
           {product.name}
         </h3>
-        <p className="mt-3 max-w-[28ch] text-xs opacity-80 sm:text-sm">
+        <p className="mt-3 max-w-[28ch] text-justify text-xs opacity-80 sm:text-sm">
           {product.description}
         </p>
 

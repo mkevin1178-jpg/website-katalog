@@ -145,12 +145,12 @@ export default function ProductDetailPage({ params }: { params: Params }) {
           <p className="font-display text-3xl font-bold text-brand-red">
             {formatRupiah(product.price)}
           </p>
-          <p className="text-pretty leading-relaxed text-neutral-600">
+          <p className="text-pretty text-justify leading-relaxed text-neutral-600">
             {product.description}
           </p>
 
           <div className="rounded-2xl bg-brand-cream p-4 text-sm text-neutral-600">
-            <p>
+            <p className="text-justify">
               Ingin pesan dalam jumlah banyak atau kirim ke luar daerah?
               Hubungi kami langsung agar bisa dibantu.
             </p>

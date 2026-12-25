@@ -26,6 +26,11 @@
     background: var(--background);
   }
 
+  p[class*="text-justify"] {
+    hyphens: auto;
+    text-align-last: auto;
+  }
+
   :focus-visible {
     outline: 2px solid #b01f24;
     outline-offset: 2px;

@@ -44,7 +44,7 @@ export default function ProductCard({
             {product.name}
           </Link>
         </h3>
-        <p className="mt-1.5 line-clamp-2 min-h-[2rem] text-xs text-brand-ink/60 sm:mt-2 sm:min-h-[2.5rem] sm:text-sm">
+        <p className="mt-1.5 line-clamp-2 min-h-[2rem] text-justify text-xs text-brand-ink/60 sm:mt-2 sm:min-h-[2.5rem] sm:text-sm">
           {product.description}
         </p>
 

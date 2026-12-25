@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import Container from "@/components/ui/Container";
@@ -13,6 +14,8 @@ const navLinks = [
   { href: "/galeri", label: "Galeri" },
   { href: "/lokasi", label: "Lokasi" },
 ];
+
+const taglineParts = site.footer.tagline.split(" · ");
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -73,7 +76,7 @@ export default function Footer() {
               <h2 className="hero-title mt-1 text-4xl leading-none tracking-tight text-[#8D0E18] sm:text-5xl">
                 Lemak Nian Oy!
               </h2>
-              <p className="mx-auto mt-3 max-w-md font-display text-sm font-semibold leading-relaxed text-[#720B14]/85 sm:text-base md:mx-0">
+              <p className="mx-auto mt-3 max-w-md font-display text-sm font-semibold leading-relaxed text-[#720B14]/85 sm:text-base md:mx-0 md:text-justify">
                 Yuk, nikmati pempek homemade khas Palembang dengan cita rasa
                 autentik sejak 2009.
               </p>
@@ -109,11 +112,24 @@ export default function Footer() {
                 className="h-auto w-44 sm:w-48"
               />
             </Link>
-            <p className="max-w-xs text-sm leading-relaxed text-[#F5D9CE]">
+            <p className="max-w-xs text-justify text-sm leading-relaxed text-[#F5D9CE]">
               {site.footer.description}
             </p>
-            <p className="text-xs font-semibold text-[#FFC83D]">
-              {site.footer.tagline}
+            <p className="text-xs font-semibold leading-relaxed text-[#FFC83D]">
+              {taglineParts.map((part, index) => (
+                <Fragment key={part}>
+                  <span className="whitespace-nowrap">
+                    {part}
+                    {index < taglineParts.length - 1 ? (
+                      <span>
+                        {"\u00A0"}
+                        <span className="inline-block align-middle">·</span>
+                      </span>
+                    ) : null}
+                  </span>
+                  {index < taglineParts.length - 1 ? " " : null}
+                </Fragment>
+              ))}
             </p>
           </div>
 
@@ -144,19 +160,17 @@ export default function Footer() {
             <address className="mt-4 space-y-4 text-sm not-italic text-[#F5D9CE]">
               <p className="flex items-start gap-3 leading-relaxed">
                 <MapPinIcon />
-                <span>{addressShort}</span>
+                <span className="flex-1 [hyphens:auto] text-justify">{addressShort}</span>
               </p>
               <div className="flex items-start gap-3">
                 <ClockIcon />
-                <div className="space-y-1.5">
+                <div className="w-full space-y-1 text-justify">
                   {site.openingHours.map((item) => (
-                    <div
-                      key={item.day}
-                      className="grid grid-cols-[6.5rem_1fr] items-baseline gap-x-4"
-                    >
+                    <p key={item.day} className="text-balance text-justify leading-relaxed">
                       <span className="font-bold text-white">{item.day}</span>
+                      {" — "}
                       <span className="tabular-nums">{item.hours}</span>
-                    </div>
+                    </p>
                   ))}
                 </div>
               </div>

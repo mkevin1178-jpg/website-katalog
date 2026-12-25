@@ -20,7 +20,7 @@ export default function AboutPreview() {
               {site.story.paragraphs.map((paragraph) => (
                 <p
                   key={paragraph}
-                  className="text-pretty text-sm leading-relaxed text-neutral-600 md:text-base"
+                  className="text-pretty text-sm leading-relaxed text-neutral-600 md:text-justify md:text-base"
                 >
                   {paragraph}
                 </p>

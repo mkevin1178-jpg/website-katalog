@@ -34,10 +34,16 @@ export default function PageHeader({
         {description ? (
           <div
             className={`max-w-2xl text-pretty text-neutral-600 ${
-              centered ? "mx-auto text-center" : ""
+              centered ? "mx-auto text-center" : "text-justify"
             }`}
           >
-            {typeof description === "string" ? <p>{description}</p> : description}
+            {typeof description === "string" ? (
+              <p className={centered ? "text-center" : "text-justify"}>
+                {description}
+              </p>
+            ) : (
+              description
+            )}
           </div>
         ) : null}
         {children}

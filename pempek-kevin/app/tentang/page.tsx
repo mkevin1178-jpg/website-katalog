@@ -153,18 +153,25 @@ const thanksDecor: DecorItem[] = [
 function StoryCard({
   title,
   paragraphs,
+  className = "",
 }: {
   title: string;
   paragraphs: string[];
+  className?: string;
 }) {
   return (
-    <div className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-neutral-100 sm:p-6">
+    <div
+      className={`rounded-2xl bg-white p-5 shadow-sm ring-1 ring-neutral-100 sm:p-6 ${className}`}
+    >
       <h3 className="font-display text-lg font-bold leading-snug text-neutral-900">
         {title}
       </h3>
       <div className="mt-2 space-y-3">
         {paragraphs.map((paragraph) => (
-          <p key={paragraph} className="text-sm leading-relaxed text-neutral-600">
+          <p
+            key={paragraph}
+            className="text-justify text-sm leading-relaxed text-neutral-600"
+          >
             {paragraph}
           </p>
         ))}
@@ -196,13 +203,13 @@ export default function TentangPage() {
           <h2 className="heading-impact text-2xl leading-tight text-neutral-900 text-balance sm:text-3xl">
             Pempek dengan Cita Rasa Autentik
           </h2>
-          <p className="text-pretty text-neutral-600">
+          <p className="text-pretty text-justify text-neutral-600">
             Berawal dari kecintaan Bu Tata terhadap kuliner khas Palembang,
             Pempek Kevin lahir pada tahun 2009 dengan sebuah keinginan sederhana:
             menghadirkan cita rasa pempek yang autentik dan berkualitas bagi
             keluarga di Bogor.
           </p>
-          <p className="text-pretty text-neutral-600">
+          <p className="text-pretty text-justify text-neutral-600">
             Sebagai pendiri sekaligus sosok pertama di balik Pempek Kevin, Bu
             Tata membawa resep keluarga dan kecintaannya pada masakan
             tradisional ke dalam setiap sajian. Dengan komitmen untuk selalu
@@ -229,38 +236,40 @@ export default function TentangPage() {
         <Container className="relative z-10 pt-4 md:pt-6">
           <Timeline items={timeline} />
 
-          <div className="mt-10 grid items-start gap-10 border-t border-[#8D0E18]/15 pt-10 md:grid-cols-2 md:gap-12">
-            <div className="space-y-6">
+          <div className="mt-10 grid gap-10 border-t border-[#8D0E18]/15 pt-10 md:grid-cols-2 md:gap-12">
+            <div className="flex flex-col gap-6">
               <div className="space-y-4 md:min-h-[8.75rem]">
                 <Badge className="self-start">Perjalanan</Badge>
                 <SectionTitle align="left">Dari 2009 hingga Hari Ini</SectionTitle>
               </div>
-              <StoryCard
-                title="Menjaga Rasa, Merawat Kepercayaan"
-                paragraphs={storyParagraphs}
-              />
               <div className="space-y-4">
                 {journeyParagraphs.map((paragraph) => (
                   <p
                     key={paragraph}
-                    className="max-w-prose text-pretty leading-relaxed text-neutral-600"
+                    className="max-w-prose text-pretty text-justify leading-relaxed text-neutral-600"
                   >
                     {paragraph}
                   </p>
                 ))}
               </div>
+              <StoryCard
+                className="mt-auto"
+                title="Menjaga Rasa, Merawat Kepercayaan"
+                paragraphs={storyParagraphs}
+              />
             </div>
-            <div className="space-y-6">
+            <div className="flex flex-col gap-6">
               <div className="space-y-4 md:min-h-[8.75rem]">
                 <Badge className="self-start">Nilai Kami</Badge>
                 <SectionTitle align="left">
                   Asli Ikan Tenggiri, Dibuat dengan Sepenuh Hati
                 </SectionTitle>
               </div>
-              <div className="space-y-4">
-                {values.map((value) => (
+              <div className="flex flex-1 flex-col gap-4">
+                {values.map((value, index) => (
                   <StoryCard
                     key={value.title}
+                    className={index === values.length - 1 ? "mt-auto" : ""}
                     title={value.title}
                     paragraphs={[value.description]}
                   />

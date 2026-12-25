@@ -38,8 +38,7 @@ export const site = {
   youtubeId: "sks_N6RW2zM",
 
   openingHours: [
-    { day: "Selasa–Minggu", hours: "13.30–19.30 WIB" },
-    { day: "Senin", hours: "Tutup" },
+    { day: "Setiap Hari", hours: "13.30–19.30 WIB" },
   ] as OpeningHour[],
 
   social: {
